@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* Al Hijaz Packages theme: green / white / mustard gold */
+@theme {
+      --animate-marquee: marquee 30s linear infinite;
+
+    --color-brand: #1E6B47;
+    --color-brand-dark: #134A31;
+    --color-brand-mid: #2B7D57;
+    --color-brand-line: #3F8D68;
+    --color-brand-deco: #23774F;
+    --color-logo: #1E7A3C;
+
+    --color-gold: #E0A526;
+    --color-gold-light: #F5D27A;
+    --color-gold-dark: #8A6100;
+    --color-on-gold: #2A1E00;
+
+    --color-gold-section: #E1AF42;
+    --color-cream: #FBF6EA;
+    --color-cream-2: #F5EBD3;
+    --color-line: #EADFC6;
+    --color-line-strong: #D3C29C;
+
+    --color-ink: #14251C;
+    --color-muted: #4F5C55;
+    --color-mint: #DCF0E5;
+
+    --font-sans: "Inter", system-ui, sans-serif;
+    --font-head: "Space Grotesk", system-ui, sans-serif;
+}
+
+
+/* Background patterns of disposable items (cup, plate, spoon, fork, box) */
+
+
+@utility bg-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240' fill='none' stroke='%232D8159' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M27 34h42'/%3E%3Cpath d='M30 34l5 50h26l5-50'/%3E%3Cpath d='M32 50h32'/%3E%3Cpath d='M54 34l7-20h9'/%3E%3Ccircle cx='178' cy='54' r='27'/%3E%3Ccircle cx='178' cy='54' r='16'/%3E%3Cellipse cx='38' cy='140' rx='9' ry='13'/%3E%3Cpath d='M38 153v42'/%3E%3Cpath d='M74 128v18M81 128v18M88 128v18'/%3E%3Cpath d='M74 146c2 9 12 9 14 0'/%3E%3Cpath d='M81 152v43'/%3E%3Cpath d='M146 164h64l-7 30h-50z'/%3E%3Cpath d='M142 164l9-15h54l9 15'/%3E%3Cpath d='M112 94h22l-3 26h-16z'/%3E%3Ccircle cx='112' cy='26' r='2'/%3E%3Ccircle cx='220' cy='118' r='2'/%3E%3Ccircle cx='18' cy='104' r='2'/%3E%3Ccircle cx='122' cy='212' r='2'/%3E%3Cpath d='M110 176v12M104 182h12'/%3E%3C/svg%3E"); background-size: 240px; }
+@utility bg-pattern-dark { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240' fill='none' stroke='%231F5D40' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M27 34h42'/%3E%3Cpath d='M30 34l5 50h26l5-50'/%3E%3Cpath d='M32 50h32'/%3E%3Cpath d='M54 34l7-20h9'/%3E%3Ccircle cx='178' cy='54' r='27'/%3E%3Ccircle cx='178' cy='54' r='16'/%3E%3Cellipse cx='38' cy='140' rx='9' ry='13'/%3E%3Cpath d='M38 153v42'/%3E%3Cpath d='M74 128v18M81 128v18M88 128v18'/%3E%3Cpath d='M74 146c2 9 12 9 14 0'/%3E%3Cpath d='M81 152v43'/%3E%3Cpath d='M146 164h64l-7 30h-50z'/%3E%3Cpath d='M142 164l9-15h54l9 15'/%3E%3Cpath d='M112 94h22l-3 26h-16z'/%3E%3Ccircle cx='112' cy='26' r='2'/%3E%3Ccircle cx='220' cy='118' r='2'/%3E%3Ccircle cx='18' cy='104' r='2'/%3E%3Ccircle cx='122' cy='212' r='2'/%3E%3Cpath d='M110 176v12M104 182h12'/%3E%3C/svg%3E"); background-size: 240px; }
+@utility bg-pattern-light { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240' fill='none' stroke='%23E6D3A8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M27 34h42'/%3E%3Cpath d='M30 34l5 50h26l5-50'/%3E%3Cpath d='M32 50h32'/%3E%3Cpath d='M54 34l7-20h9'/%3E%3Ccircle cx='178' cy='54' r='27'/%3E%3Ccircle cx='178' cy='54' r='16'/%3E%3Cellipse cx='38' cy='140' rx='9' ry='13'/%3E%3Cpath d='M38 153v42'/%3E%3Cpath d='M74 128v18M81 128v18M88 128v18'/%3E%3Cpath d='M74 146c2 9 12 9 14 0'/%3E%3Cpath d='M81 152v43'/%3E%3Cpath d='M146 164h64l-7 30h-50z'/%3E%3Cpath d='M142 164l9-15h54l9 15'/%3E%3Cpath d='M112 94h22l-3 26h-16z'/%3E%3Ccircle cx='112' cy='26' r='2'/%3E%3Ccircle cx='220' cy='118' r='2'/%3E%3Ccircle cx='18' cy='104' r='2'/%3E%3Ccircle cx='122' cy='212' r='2'/%3E%3Cpath d='M110 176v12M104 182h12'/%3E%3C/svg%3E"); background-size: 240px; }
+@utility bg-pattern-gold { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240' fill='none' stroke='%23CC9A2C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M27 34h42'/%3E%3Cpath d='M30 34l5 50h26l5-50'/%3E%3Cpath d='M32 50h32'/%3E%3Cpath d='M54 34l7-20h9'/%3E%3Ccircle cx='178' cy='54' r='27'/%3E%3Ccircle cx='178' cy='54' r='16'/%3E%3Cellipse cx='38' cy='140' rx='9' ry='13'/%3E%3Cpath d='M38 153v42'/%3E%3Cpath d='M74 128v18M81 128v18M88 128v18'/%3E%3Cpath d='M74 146c2 9 12 9 14 0'/%3E%3Cpath d='M81 152v43'/%3E%3Cpath d='M146 164h64l-7 30h-50z'/%3E%3Cpath d='M142 164l9-15h54l9 15'/%3E%3Cpath d='M112 94h22l-3 26h-16z'/%3E%3Ccircle cx='112' cy='26' r='2'/%3E%3Ccircle cx='220' cy='118' r='2'/%3E%3Ccircle cx='18' cy='104' r='2'/%3E%3Ccircle cx='122' cy='212' r='2'/%3E%3Cpath d='M110 176v12M104 182h12'/%3E%3C/svg%3E"); background-size: 240px; }
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 96px;
+    }
+    body {
+        @apply bg-white font-sans text-ink antialiased;
+    }
+    h1, h2, h3 {
+        @apply font-head;
+    }
+    :focus-visible {
+        outline: 3px solid var(--color-gold);
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    .container-site {
+        @apply mx-auto w-full max-w-[1200px] px-6;
+    }
+    .btn {
+        @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2.5 rounded-xl border-2 border-transparent px-6 py-3 text-base font-semibold no-underline transition hover:-translate-y-px disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0;
+    }
+    .btn-gold {
+        @apply bg-gold text-on-gold shadow-[0_4px_14px_rgba(224,165,38,0.35)];
+    }
+    .btn-green {
+        @apply bg-brand text-white hover:bg-brand-dark;
+    }
+    .btn-outline-light {
+        @apply border-white bg-transparent text-white hover:bg-white hover:text-brand-dark;
+    }
+    .field-input {
+        @apply min-h-12 w-full rounded-[10px] border border-line-strong bg-white px-3 py-2.5 text-[15px] text-ink;
+    }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
